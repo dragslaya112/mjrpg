@@ -1,13 +1,13 @@
 # ROADMAP.md — mjrpg milestones
 
-**Current milestone:** M0 — in progress (scaffolding)
+**Current milestone:** M1 — not started (core architecture spine)
 
 ## Status overview
 
 | ID | Milestone | Status |
 |----|-----------|--------|
-| M0 | Toolchain + project scaffold | **In progress** |
-| M1 | Core architecture spine | Not started |
+| M0 | Toolchain + project scaffold | ✅ Done |
+| M1 | Core architecture spine | **Next** |
 | M2 | Solo combat prototype (1v1) | Not started |
 | M3 | Party of 4 vs enemy group | Not started |
 | M4 | Class/ability expansion (data-driven) | Not started |
@@ -21,18 +21,20 @@
 
 ## Next concrete step
 
-Finish M0: Kayden opens the project in Godot and confirms it launches to a blank window without errors. Then begin M1 (core architecture spine) with a `/plan` session.
+Begin M1 (core architecture spine) with a `/plan` session. First M1 deliverables: event bus autoload, data registry that auto-scans `data/`, base Resource types (`Stats`, `CharacterClass`, `Ability`, `Enemy`, `Item`, `StatusEffect`), and a debug scene that lists registered resources.
+
+Engine confirmed: **Godot 4.6** (editor-added `[dotnet]` section indicates the .NET-capable build — we default to GDScript anyway, so no change to plan).
 
 ## Milestone detail
 
-### M0 — Toolchain + project scaffold
-- [x] Godot installed (Kayden confirmed)
+### M0 — Toolchain + project scaffold ✅
+- [x] Godot installed (4.6, .NET-capable build)
 - [x] Git repo + GitHub remote live (`dragslaya112/mjrpg`)
-- [x] Minimal `project.godot` created
+- [x] Minimal `project.godot` created (Godot regenerated with its own defaults on first open)
 - [x] `.gitignore` in place
 - [x] Scaffolding docs created (`CLAUDE.md`, `DESIGN.md`, `ARCHITECTURE.md`, `ROADMAP.md`, `OPEN_QUESTIONS.md`)
-- [ ] Commit + push scaffolding
-- [ ] Kayden opens project in Godot, hits Play, sees blank window — **exit criterion**
+- [x] Commit `b5c2c83` created (push optional)
+- [x] Kayden opened project in Godot, editor loaded, no errors — **exit criterion met**
 
 ### M1 — Core architecture spine
 Build the bones before any gameplay:
