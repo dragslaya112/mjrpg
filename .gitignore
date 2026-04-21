@@ -1,0 +1,21 @@
+# Godot 4+
+.godot/
+/builds/
+/export/
+*.translation
+
+# OS junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Local env / secrets
+.env
+*.local
